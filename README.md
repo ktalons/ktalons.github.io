@@ -1,17 +1,15 @@
-# ktalons.github.io
+![ktalons.github.io: portfolio built with Hugo and Catppuccin Mocha](.github/readme/site-banner.png)
 
-Personal portfolio site for **Kyle Versluis** — Cybersecurity Engineer.
+[![Deploy][deploy-badge]][deploy]
+[![Hugo Extended][hugo-badge]][hugo]
+[![Live site][live-badge]][live]
 
-Live at: [https://ktalons.github.io](https://ktalons.github.io)
+**Personal portfolio site for Kyle Versluis, Cybersecurity Engineer.**
 
-## Stack
+Built with Hugo Extended and the hugo-coder theme in a Catppuccin Mocha palette, and deployed
+to GitHub Pages by GitHub Actions on every push to `main`. Live at <https://ktalons.github.io>.
 
-- [Hugo Extended](https://gohugo.io) (static site generator)
-- [hugo-coder](https://github.com/luizdepra/hugo-coder) theme (vendored as a git submodule)
-- [Catppuccin Mocha](https://catppuccin.com/palette/) palette — Peach `#fab387` primary, Mauve `#cba6f7` secondary
-- Deployed to GitHub Pages via GitHub Actions on every push to `main`
-
-## Local development
+## Quick start
 
 ```bash
 # Clone with submodules
@@ -23,83 +21,70 @@ hugo server -D
 # Visit http://localhost:1313
 ```
 
-## Content layout
+<details>
+<summary>Hugo version, and adding a new blog post</summary>
 
-```
-content/
-├── _index.md                       # Home (hero only; body intentionally empty, `description` drives meta tags)
-├── about.md
-├── contact.md
-├── blog/
-│   ├── _index.md                   # cascade: posts get type "posts" (date, reading time, tags)
-│   ├── welcome.md                  # "What's brewing?"
-│   ├── talonsoclab-booting.md      # TalonSocLab kickoff (aliases cover two retired URLs)
-│   ├── phase-0-off-the-dongle.md
-│   ├── phase-a-active-is-not-proof.md
-│   ├── complyroll-a-rollup-is-not-a-report.md
-│   ├── still-searching-still-building.md
-│   ├── complyroll-sarif-joins-in.md
-│   ├── bashedlogs-dont-trust-the-tag.md
-│   ├── casa-v5-rebuilt-around-the-core.md
-│   └── portfolio-refresh.md        # "What's brewing? A portfolio refresh"
-├── projects/                       # listed by `weight` (1 = first), one page (pagerSize 20)
-│   ├── _index.md
-│   ├── talonsoclab.md              # 1  Personal SOC built in public
-│   ├── casa.md                     # 2  AI-assisted security triage
-│   ├── complyroll.md               # 3  FedRAMP 20x vulnerability reports
-│   ├── financial-security-incident-lab.md  # 4  Synthetic incident investigation
-│   ├── bashedlogs.md               # 5  Bash log triage CLI
-│   ├── home-vpn-lab.md             # 6  Sanitized WireGuard reference build
-│   └── cybersec-discord-bot.md     # 7  Discord bot for Cyber Saguaros
-└── h4ck-m3/
-    └── _index.md                   # Easter-egg mini-game menu (hidden from nav)
-```
-
-Top nav (set in `hugo.toml`): **About · Projects · Blog · Contact**. The E@st3r Egg Cyb3r Ski11 G@m3 page is intentionally hidden (`build.list = never`) and reachable at `/h4ck-m3/` via the roaming Talons icon on the homepage (or by typing the URL).
-
-Older project pages with `build.list = never` remain available at their direct URLs.
-
-## Site features
-
-- **Status pills** — `{{< pill "indev" >}}…{{< /pill >}}` shortcode (variants: `indev`, `live`, others in `layouts/shortcodes/pill.html`) used on the homepage hero + project cards to communicate state
-- **Light / dark toggle** — theme default; Catppuccin Mocha (dark) and Catppuccin Latte (light) variants of the same accents
-- **E@st3r Egg Cyb3r Ski11 G@m3** at `/h4ck-m3/` — 3-tier badge menu (Rookie · Cyber Student · Cyber Ninja), 6 browser-side mini-games, no backend or telemetry:
-  - **Phishing or Legit** (Rookie)
-  - **Spot the Malicious URL** (Rookie)
-  - **Cipher Decoder** (Cyber Student)
-  - **MITRE ATT&CK Match** (Cyber Student)
-  - **Hash Identifier** (Cyber Ninja)
-  - **Find the IOC** (Cyber Ninja)
-- **Hero fade-in** animation via `assets/js/hero-fade.js`
-
-## Theme customization
-
-- `hugo.toml` — site config, top nav, social icons, FontAwesome, custom JS bundle
-- `assets/css/custom.css` — Catppuccin Mocha overrides + status pills + hover polish
-  - Swap primary/secondary accent by flipping `--accent-primary` and `--accent-secondary` in `:root`
-- `assets/js/` — `hero-fade.js` + 8 easter-egg game scripts (`hackme.js`, `hackme-menu.js`, `phishing-game.js`, `malicious-url-game.js`, `cipher-decoder-game.js`, `mitre-match-game.js`, `hash-id-game.js`, `find-ioc-game.js`)
-- `layouts/shortcodes/` — `pill.html` (status badges), `hackme-menu.html`, `gif.html` (CSP-safe inline GIFs)
-- `layouts/_partials/` — `head/extensions.html` (extra `<head>` content), `list.html` (list page override), `home/extensions.html` (the "Latest:" line under the hero, newest blog post)
-
-## Catppuccin reference
-
-Site uses the [Catppuccin Mocha](https://catppuccin.com/palette/) (dark) palette:
-
-| Slot | Hex |
-|---|---|
-| Base (background) | `#1e1e2e` |
-| Text | `#cdd6f4` |
-| **Peach (primary accent)** | `#fab387` |
-| **Mauve (secondary accent)** | `#cba6f7` |
-
-Light-mode toggle uses [Catppuccin Latte](https://catppuccin.com/palette/) variants of the same accents.
-
-## Adding a new blog post
+CI builds with Hugo Extended 0.161.1 (`HUGO_VERSION` in `.github/workflows/hugo.yml`). Run the
+same version locally so a page that builds here also builds in CI.
 
 ```bash
 hugo new content blog/your-post-slug.md
 ```
 
+</details>
+
+## What it does
+
+- **Projects, blog, about and contact pages**, with the top nav set in `hugo.toml`:
+  About · Projects · Blog · Contact
+- **Status pills** on the homepage hero and project cards, from the `pill` shortcode
+- **Light and dark toggle**: Catppuccin Mocha (dark) and Catppuccin Latte (light), same accents
+- **E@st3r Egg Cyb3r Ski11 G@m3** at `/h4ck-m3/`: six browser-side mini-games in three tiers,
+  with no backend or telemetry
+- **Hero fade-in** animation via `assets/js/hero-fade.js`
+
+<details>
+<summary>The six mini-games, and how the hidden page is reached</summary>
+
+The page is intentionally hidden (`build.list = never`) and reachable at `/h4ck-m3/` through the
+roaming Talons icon on the homepage, or by typing the URL. It has a 3-tier badge menu (Rookie ·
+Cyber Student · Cyber Ninja):
+
+- **Phishing or Legit** (Rookie)
+- **Spot the Malicious URL** (Rookie)
+- **Cipher Decoder** (Cyber Student)
+- **MITRE ATT&CK Match** (Cyber Student)
+- **Hash Identifier** (Cyber Ninja)
+- **Find the IOC** (Cyber Ninja)
+
+</details>
+
+## Documentation
+
+- [docs/CONTENT.md](docs/CONTENT.md): the content layout, project ordering and hidden pages
+- [docs/THEME.md](docs/THEME.md): where each customization lives, and the Catppuccin palette
+- [docs/README.md](docs/README.md): every page in this repository, in one index
+
+## Contributing and security
+
+Spotted something wrong on the site, including a security problem? Tell me through the
+[contact page](https://ktalons.github.io/contact/).
+
+## Follow along
+
+<img src=".github/readme/site-mark-64.png" width="20" align="top" alt=""> Blog posts: <https://ktalons.github.io/blog/><br>
+<img src=".github/readme/site-mark-64.png" width="20" align="top" alt=""> Projects: <https://ktalons.github.io/projects/><br>
+<img src=".github/readme/site-mark-64.png" width="20" align="top" alt=""> GitHub: <https://github.com/ktalons><br>
+<img src=".github/readme/site-mark-64.png" width="20" align="top" alt=""> LinkedIn: <https://www.linkedin.com/in/ta1ons/>
+
 ## License
 
-Site content © Kyle Versluis. Site code (config + custom CSS + custom JS + custom shortcodes) MIT.
+Site content © Kyle Versluis. Site code (config, custom CSS, custom JS and custom shortcodes) is
+MIT.
+
+[deploy-badge]: https://github.com/ktalons/ktalons.github.io/actions/workflows/hugo.yml/badge.svg
+[hugo-badge]: https://img.shields.io/badge/Hugo_Extended-0.161.1-FF4088?logo=hugo&logoColor=white
+[live-badge]: https://img.shields.io/badge/live-ktalons.github.io-fab387
+[deploy]: https://github.com/ktalons/ktalons.github.io/actions/workflows/hugo.yml
+[hugo]: https://gohugo.io
+[live]: https://ktalons.github.io
