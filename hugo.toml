@@ -82,7 +82,7 @@ projects = "/projects/:slug/"
   name = "Email"
   icon = "fa-solid fa-envelope fa-2x"
   weight = 3
-  url = "mailto:ktalons@proton.me"
+  url = "mailto:kyle@talons.blog"
 
 [[params.social]]
   name = "RSS"

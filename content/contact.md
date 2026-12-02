@@ -10,7 +10,7 @@ I'm based in Tucson, Arizona. Reach out to talk about security operations, criti
 
 Best ways to reach me:
 
-- **Email:** [ktalons@proton.me](mailto:ktalons@proton.me)
+- **Email:** [kyle@talons.blog](mailto:kyle@talons.blog)
 - **LinkedIn:** [www.linkedin.com/in/ta1ons](https://www.linkedin.com/in/ta1ons/)
 - **GitHub:** [github.com/ktalons](https://github.com/ktalons)
 
