@@ -1,4 +1,4 @@
-baseURL = "https://ktalons.github.io/"
+baseURL = "https://talons.blog/"
 title = "Kyle Versluis"
 theme = "hugo-coder"
 locale = "en"

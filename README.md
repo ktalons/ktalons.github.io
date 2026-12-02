@@ -1,4 +1,4 @@
-![ktalons.github.io: portfolio built with Hugo and Catppuccin Mocha](.github/readme/site-banner.png)
+![talons.blog: portfolio built with Hugo and Catppuccin Mocha](.github/readme/site-banner.png)
 
 [![Deploy][deploy-badge]][deploy]
 [![Hugo Extended][hugo-badge]][hugo]
@@ -7,7 +7,7 @@
 **Personal portfolio site for Kyle Versluis, Cybersecurity Engineer.**
 
 Built with Hugo Extended and the hugo-coder theme in a Catppuccin Mocha palette, and deployed
-to GitHub Pages by GitHub Actions on every push to `main`. Live at <https://ktalons.github.io>.
+to GitHub Pages by GitHub Actions on every push to `main`. Live at <https://talons.blog>.
 
 ## Quick start
 
@@ -68,12 +68,12 @@ Cyber Student · Cyber Ninja):
 ## Contributing and security
 
 Spotted something wrong on the site, including a security problem? Tell me through the
-[contact page](https://ktalons.github.io/contact/).
+[contact page](https://talons.blog/contact/).
 
 ## Follow along
 
-<img src=".github/readme/site-mark-64.png" width="20" align="top" alt=""> Blog posts: <https://ktalons.github.io/blog/><br>
-<img src=".github/readme/site-mark-64.png" width="20" align="top" alt=""> Projects: <https://ktalons.github.io/projects/><br>
+<img src=".github/readme/site-mark-64.png" width="20" align="top" alt=""> Blog posts: <https://talons.blog/blog/><br>
+<img src=".github/readme/site-mark-64.png" width="20" align="top" alt=""> Projects: <https://talons.blog/projects/><br>
 <img src=".github/readme/site-mark-64.png" width="20" align="top" alt=""> GitHub: <https://github.com/ktalons><br>
 <img src=".github/readme/site-mark-64.png" width="20" align="top" alt=""> LinkedIn: <https://www.linkedin.com/in/ta1ons/>
 
@@ -84,7 +84,7 @@ MIT.
 
 [deploy-badge]: https://github.com/ktalons/ktalons.github.io/actions/workflows/hugo.yml/badge.svg
 [hugo-badge]: https://img.shields.io/badge/Hugo_Extended-0.161.1-FF4088?logo=hugo&logoColor=white
-[live-badge]: https://img.shields.io/badge/live-ktalons.github.io-fab387
+[live-badge]: https://img.shields.io/badge/live-talons.blog-fab387
 [deploy]: https://github.com/ktalons/ktalons.github.io/actions/workflows/hugo.yml
 [hugo]: https://gohugo.io
-[live]: https://ktalons.github.io
+[live]: https://talons.blog
